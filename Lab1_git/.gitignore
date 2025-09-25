@@ -1,1 +1,7 @@
-/bin/
+#Ficheiros Eclipse
+.classpath
+.projects
+.settings/
+
+#diretório de ficheiros compilados
+bin/
