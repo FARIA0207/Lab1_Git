@@ -44,6 +44,10 @@ public class Utente {
 		this.peso = peso; 
 	}
 	
+	public float calcularIMC() {
+		return peso/ (altura * altura);
+	}
+	
 	@Override
 	public String toString() {
 	    return "Utente{" +
