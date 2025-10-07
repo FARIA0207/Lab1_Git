@@ -49,6 +49,13 @@ public class Utente {
 		return peso/ (altura * altura);
 	}
 	
+	public void imprimirIMC() {
+	    System.out.println("Nome: " + nome);
+	    System.out.println("Altura: " + altura + " m");
+	    System.out.println("Peso: " + peso + " kg");
+	    System.out.printf("IMC: %.2f%n", calcularIMC());
+	}
+	
 	@Override
 	public String toString() {
 	    return "Utente{" +
